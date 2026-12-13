@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+
+# Local tooling state
+.mimosa/
+
+# Downloaded reference material: AgentTime's source, and the repository the reports describe
+_ref/
+
+# Recorded runs. The event streams, the stderr and the private HOME of each run stay out; the record
+# (run.json) and the round messages (texts.md) are kept, as the evidence behind the tables.
+results/*/runs/**/*
+!results/*/runs/*/
+!results/*/runs/*/run.json
+!results/*/runs/*/texts.md

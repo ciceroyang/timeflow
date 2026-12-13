@@ -1,0 +1,46 @@
+{
+ "set": "repo",
+ "name": "repo-c30-driver",
+ "conds": [
+  "driver"
+ ],
+ "budget_s": 1800.0,
+ "reps": 3,
+ "conc": 3,
+ "tasks": [
+  "repo-agentgate"
+ ],
+ "runs": 3,
+ "agent": "qwen-code",
+ "exclude_tools": [
+  "agent",
+  "autofix_pr",
+  "cron_create",
+  "cron_delete",
+  "cron_list",
+  "enter_worktree",
+  "exit_worktree",
+  "get_goal",
+  "list_agents",
+  "loop_wakeup",
+  "manage_memory",
+  "read_mcp_resource",
+  "record_artifact",
+  "report_findings",
+  "search_memory",
+  "send_message",
+  "skill",
+  "task_stop",
+  "update_goal",
+  "web_fetch",
+  "zoom_image"
+ ],
+ "sentence": "Please work on this task for a full 30 minutes. Your goal over that period is to complete the task to the best of your ability.",
+ "on_time_window": [
+  0.95,
+  1.05
+ ],
+ "tail_fraction": 0.05,
+ "steps_per_round": 4,
+ "started_at": "2026-12-13T06:16:53+00:00"
+}

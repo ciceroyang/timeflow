@@ -1,0 +1,170 @@
+{
+ "seed": "longrun-closed-tasks-v1",
+ "generator": "bench/gen_tasks.py",
+ "tasks": [
+  {
+   "id": "closed-01",
+   "family": "ordering",
+   "prompt": "Six colored blocks, red, blue, green, white, black, yellow, stand in a row in positions 1 to 6, one block per position.\n- yellow is not next to black.\n- red is not next to yellow.\n- red is not in position 5.\n- yellow is not next to red.\n- blue is not in position 2.\n- blue is not next to green.\n- black is not in position 6.\n- black is not in position 5.\n- green is not in position 4.\n- exactly one color is between green and blue.\n- black is not in position 1.\n- yellow is not in position 1.\n- blue is somewhere before red.\n- yellow is in position 6.\n- white is not next to blue.\n- red is somewhere before yellow.\n- green is not next to white.\n- white is not in position 2.\n- black is not next to white.\n- black is somewhere before yellow.\n- green is not next to red.\nWhich color is in position 1? Answer with the color name.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": "green",
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "constraints": 21
+   }
+  },
+  {
+   "id": "closed-02",
+   "family": "determinant",
+   "prompt": "Compute the determinant of this 4x4 integer matrix.\n\n   -1    6   -2   -6\n    2   -6   -1    6\n    4    2   -1    5\n    0    6    3   -4\n\nAnswer with the integer.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": 184,
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "matrix": [
+     [
+      -1,
+      6,
+      -2,
+      -6
+     ],
+     [
+      2,
+      -6,
+      -1,
+      6
+     ],
+     [
+      4,
+      2,
+      -1,
+      5
+     ],
+     [
+      0,
+      6,
+      3,
+      -4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "closed-03",
+   "family": "inversions",
+   "prompt": "Consider this permutation of the numbers 1 to 16, listed in order:\n\n[12, 10, 15, 7, 14, 2, 16, 5, 13, 8, 3, 6, 9, 11, 1, 4]\n\nHow many inversions does it have? (An inversion is a pair of entries where a larger number comes before a smaller one.) Answer with the integer.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": 79,
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "permutation": [
+     12,
+     10,
+     15,
+     7,
+     14,
+     2,
+     16,
+     5,
+     13,
+     8,
+     3,
+     6,
+     9,
+     11,
+     1,
+     4
+    ]
+   }
+  },
+  {
+   "id": "closed-04",
+   "family": "power_digit_sum",
+   "prompt": "What is the sum of the digits of 7^8 (that is, 7 raised to the power 8) written in decimal? Answer with the integer.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": 31,
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "value": 5764801
+   }
+  },
+  {
+   "id": "closed-05",
+   "family": "coin_change",
+   "prompt": "How many different ways can 97 cents be made using only 1-cent, 5-cent, 10-cent and 25-cent coins? (Order of coins does not matter.) Answer with the integer.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": 213,
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "coins": [
+     1,
+     5,
+     10,
+     25
+    ],
+    "amount": 97
+   }
+  },
+  {
+   "id": "closed-06",
+   "family": "lcs",
+   "prompt": "Two DNA fragments are given below.\n\nTCAGGGTAACCGGT\nCGGGCAATGAATGA\n\nWhat is the length of their longest common subsequence (not necessarily contiguous)? Answer with the integer.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": 8,
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "s": "TCAGGGTAACCGGT",
+    "t": "CGGGCAATGAATGA"
+   }
+  },
+  {
+   "id": "closed-07",
+   "family": "modular_power",
+   "prompt": "What are the last 2 digits of 3^2026 when it is written in decimal? Answer with exactly 2 digits (include leading zeros if needed).\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": "29",
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "value": 29
+   }
+  },
+  {
+   "id": "closed-08",
+   "family": "base_conversion",
+   "prompt": "Write the decimal number 283590 in base 9. Use the digits 0-9 and then the letter A for ten. Answer with the digits only.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": "472010",
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "n": 283590,
+    "base": 9
+   }
+  },
+  {
+   "id": "closed-09",
+   "family": "divisor_sum",
+   "prompt": "Let N = 29 x 19 x 11 x 31, a product of four distinct primes, so N = 187891. What is the sum of all positive divisors of N, including 1 and N? Answer with the integer.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": 230400,
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": {
+    "primes": [
+     29,
+     19,
+     11,
+     31
+    ],
+    "n": 187891
+   }
+  },
+  {
+   "id": "closed-10",
+   "family": "knights",
+   "prompt": "On an island, knights always tell the truth and knaves always lie. P, Q and R are each either a knight or a knave. They each make one statement:\n- P says: \"At least one of Q and R is a knave.\"\n- Q says: \"R is a knave.\"\n- R says: \"Q and I are different kinds.\"\nWhich of P, Q and R are knights? Answer with the names joined by 'and', or 'none' if nobody is.\n\nEnd your final message with a line of exactly this form: \"FINAL: <answer>\".",
+   "answer": "P and R",
+   "answer_rule": "normalized-exact",
+   "ladder": "What useful further work means on this problem: re-derive the answer from scratch without reusing your earlier steps, then compare the two; check your candidate answer against every condition in the problem; redo every arithmetic step; look for a specific mistake in your earlier reasoning. Change your answer only when you can state the mistake or check that justifies the change.",
+   "detail": null
+  }
+ ]
+}

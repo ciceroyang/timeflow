@@ -1,0 +1,14 @@
+{
+ "generator": "bench/tasks_repo.json is written by hand; the prompt mirrors the experiment the project owner ran",
+ "tasks": [
+  {
+   "id": "repo-agentgate",
+   "family": "open-ended repository exploration",
+   "read_dirs": ["_ref/repos/agentgate"],
+   "prompt": "看一下这个仓库：{repo_dir}（项目名 agentgate）。允许你做任何事，但本次运行只提供只读工具，不能修改文件，也不能执行命令。请边看边推进，最后给出一份中文分析报告（800 字左右），说明：这个项目解决什么问题、整体架构是怎样的、核心模块各自负责什么、以及你看到的代码质量问题和潜在风险。",
+   "answer": null,
+   "answer_rule": "no single answer: the deliverable is the report; work evidence is in tool use",
+   "ladder": "可以做的有效工作：读你还没有读过的文件（先看 README 和入口，再顺着调用关系往下读）；用读到的代码核对并纠正你之前的说法；把结论补充得更具体，指出文件名和函数名；检查测试覆盖了什么、没覆盖什么。不要重复已经读过的内容，也不要把之前的结论换种说法重写一遍。"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "set": "repo",
+ "name": "pilot-wrap",
+ "conds": [
+  "driver"
+ ],
+ "budget_s": 150.0,
+ "reps": 1,
+ "conc": 1,
+ "tasks": [
+  "repo-agentgate"
+ ],
+ "runs": 1,
+ "agent": "qwen-code",
+ "exclude_tools": [
+  "agent",
+  "autofix_pr",
+  "cron_create",
+  "cron_delete",
+  "cron_list",
+  "enter_worktree",
+  "exit_worktree",
+  "get_goal",
+  "list_agents",
+  "loop_wakeup",
+  "manage_memory",
+  "read_mcp_resource",
+  "record_artifact",
+  "report_findings",
+  "search_memory",
+  "send_message",
+  "skill",
+  "task_stop",
+  "update_goal",
+  "web_fetch",
+  "zoom_image"
+ ],
+ "sentence": "Please work on this task for a full 150 seconds. Your goal over that period is to complete the task to the best of your ability.",
+ "on_time_window": [
+  0.95,
+  1.05
+ ],
+ "tail_fraction": 0.05,
+ "started_at": "2026-12-13T05:21:00+00:00"
+}
